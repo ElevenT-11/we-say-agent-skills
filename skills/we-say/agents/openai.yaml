@@ -1,0 +1,5 @@
+interface:
+  display_name: "We Say Archive"
+  short_description: "Summarize and analyze your We Say diary archive."
+  default_prompt: "Use $we-say-skills to summarize my recent We Say entries and answer questions with cited archive evidence."
+
